@@ -5,6 +5,7 @@ requires-python = ">=3.12"
 dependencies = ["pip>=26.2.0"]
 
 [tool.uv.sources]
+rltest = { git = "https://github.com/ethanglaser/RLTest.git", branch = "fix/redis-stdio-to-file" }
 
 [tool.uv.workspace]
 members = ["tests/pytests"]
